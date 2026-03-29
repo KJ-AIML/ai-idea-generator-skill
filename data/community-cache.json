@@ -1,0 +1,122 @@
+{
+  "r/healthcare": {
+    "members": 200000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/HealthIT": {
+    "members": 52266,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/medicalbilling": {
+    "members": 40000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/Teachers": {
+    "members": 500000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/Professors": {
+    "members": 100000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/EdTech": {
+    "members": 50000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/entrepreneur": {
+    "members": 1500000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/smallbusiness": {
+    "members": 1000000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/SaaS": {
+    "members": 150000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/startups": {
+    "members": 1500000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/fitness": {
+    "members": 10000000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/personaltraining": {
+    "members": 100000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/Electricians": {
+    "members": 545000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/HVAC": {
+    "members": 231000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/RestaurantOwners": {
+    "members": 50000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/RealEstate": {
+    "members": 1500000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/realtors": {
+    "members": 100000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/marketing": {
+    "members": 1000000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/humanresources": {
+    "members": 200000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  },
+  "r/Lawyers": {
+    "members": 200000,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 30
+  }
+}

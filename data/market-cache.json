@@ -1,0 +1,62 @@
+{
+  "healthcare_compliance": {
+    "tam": "$12B",
+    "sam": "$3.5B",
+    "som": "$350M",
+    "sources": ["CAQH 2024", "HIPAA Journal 2025"],
+    "growth_rate": "12% CAGR",
+    "confidence": 0.75,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  },
+  "edtech": {
+    "tam": "$340B",
+    "sam": "$85B",
+    "som": "$8.5B",
+    "sources": ["EdSurge 2025", "CB Insights"],
+    "growth_rate": "16% CAGR",
+    "confidence": 0.82,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  },
+  "saas": {
+    "tam": "$317B",
+    "sam": "$150B",
+    "som": "$15B",
+    "sources": ["Gartner 2025", "Bessemer SaaS Index"],
+    "growth_rate": "18% CAGR",
+    "confidence": 0.90,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  },
+  "fintech": {
+    "tam": "$312B",
+    "sam": "$156B",
+    "som": "$15.6B",
+    "sources": ["Statista Fintech 2025", "CB Insights"],
+    "growth_rate": "25% CAGR",
+    "confidence": 0.85,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  },
+  "fitness": {
+    "tam": "$105B",
+    "sam": "$15B",
+    "som": "$1.5B",
+    "sources": ["IHRSA 2025", "Mindbody"],
+    "growth_rate": "22% CAGR",
+    "confidence": 0.80,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  },
+  "real_estate": {
+    "tam": "$3.7T",
+    "sam": "$86B",
+    "som": "$8.6B",
+    "sources": ["NAR 2025", "Crexi"],
+    "growth_rate": "14% CAGR",
+    "confidence": 0.78,
+    "last_updated": "2026-03-30T00:00:00Z",
+    "ttl_days": 90
+  }
+}

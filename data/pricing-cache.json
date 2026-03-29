@@ -1,0 +1,58 @@
+{
+  "waystar": {
+    "pricing": {"estimated": "$10000+/mo", "model": "Enterprise"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "healthcare-rcm"
+  },
+  "experian-health": {
+    "pricing": {"estimated": "Custom", "model": "Enterprise"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "healthcare-rcm"
+  },
+  "salesforce": {
+    "pricing": {"estimated": "$25-300/user/mo", "model": "Per-user"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "crm"
+  },
+  "hubspot": {
+    "pricing": {"estimated": "Free-$3200/mo", "model": "Tiered"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "crm"
+  },
+  "jasper": {
+    "pricing": {"estimated": "$39-125/mo", "model": "Tiered"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "ai-writing"
+  },
+  "copy-ai": {
+    "pricing": {"estimated": "Free-$49/mo", "model": "Freemium"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "ai-writing"
+  },
+  "trainerize": {
+    "pricing": {"estimated": "$25-150/mo", "model": "Tiered"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "fitness"
+  },
+  "truecoach": {
+    "pricing": {"estimated": "$49-199/mo", "model": "Tiered"},
+    "last_updated": "2026-03-30T00:00:00Z",
+    "source": "training_data",
+    "ttl_days": 7,
+    "category": "fitness"
+  }
+}

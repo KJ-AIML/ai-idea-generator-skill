@@ -1,0 +1,117 @@
+{
+  "skill_name": "ai-idea-generator",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "generate-new-ai-ideas-in-healthcare",
+      "prompt": "I want to build an AI startup in the healthcare compliance space. Can you generate 3 validated AI startup ideas with full market research, validation data, and go-to-market strategy? I'm particularly interested in opportunities for small to medium-sized clinics or practices.",
+      "expected_output": "3 complete AI startup ideas, each with: core insight, solution description, market validation with community sizes, target customers, pricing model, MVP approach, distribution strategy, expansion path, and data/proof points. Output should include both markdown report and structured JSON for each idea.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "has_3_ideas",
+          "description": "Output includes exactly 3 distinct AI startup ideas",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_3_community_sizes",
+          "description": "Each idea includes at least 3 community sizes with specific member counts (not ranges)",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_pricing_model",
+          "description": "Each idea includes at least 2 pricing tiers with specific dollar amounts",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_distribution_channels",
+          "description": "Each idea names at least 3 specific distribution channels (communities, platforms, partnerships)",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_json_output",
+          "description": "Output includes valid JSON structure matching the schema in SKILL.md",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_proof_points",
+          "description": "Each idea includes at least 3 data-backed proof points with sources",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_mvp_metrics",
+          "description": "Each idea includes at least 3 measurable MVP validation metrics",
+          "type": "quantitative"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "validate-user-ai-tutoring-idea",
+      "prompt": "I'm thinking of building an AI-powered tutoring platform that adapts to each student's learning style and tracks progress over time. Can you validate this idea with market research? I want to know if this is worth pursuing, who would pay for it, what price point makes sense, and how I should approach distribution. Please include competitor analysis and specific communities I should research.",
+      "expected_output": "Comprehensive validation report including: market size analysis, competitive landscape, target customer segments, pricing recommendations with benchmarks, distribution channels with specific community names, validation metrics, and go/no-go recommendation with reasoning. Should include both detailed markdown and structured JSON.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "has_go_no_go_recommendation",
+          "description": "Report includes clear go/no-go/conditional recommendation with reasoning",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_competitor_analysis",
+          "description": "Report analyzes at least 5 competitors with pricing and gaps",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_kill_criteria",
+          "description": "Report includes specific kill criteria or success metrics",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_pricing_benchmarks",
+          "description": "Pricing recommendations reference at least 3 comparable products",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_community_names",
+          "description": "Report names at least 5 specific communities for distribution research",
+          "type": "quantitative"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "eval_name": "generate-adjacent-ideas-from-reference",
+      "prompt": "I found this idea on Ideabrowser: 'Outcome tracking dashboard for independent tutors - Private tutoring is one of the few services where the buyer pays premium rates and has no objective way to measure what they received. GradeProof gives tutors a dashboard that tracks real student outcomes and turns them into shareable proof.'\n\nCan you generate 3 similar ideas that follow this same pattern (outcome tracking + proof for service providers) but in different markets? Please validate each with market data, community sizes, and go-to-market strategy like Ideabrowser does.",
+      "expected_output": "3 adjacent ideas following the 'outcome tracking + proof for service providers' pattern. Each should include: the core insight about the market, the solution, market validation with specific community sizes (subreddits, forums), target customers, pricing model, MVP approach, distribution strategy, and expansion path. Should match Ideabrowser's depth and include both markdown and JSON outputs.",
+      "files": [],
+      "assertions": [
+        {
+          "name": "follows_reference_pattern",
+          "description": "All 3 ideas follow the same pattern as the reference (outcome tracking + proof for service providers)",
+          "type": "qualitative"
+        },
+        {
+          "name": "different_markets",
+          "description": "Each idea targets a distinctly different market (no overlap)",
+          "type": "qualitative"
+        },
+        {
+          "name": "has_community_validation",
+          "description": "Each idea includes at least 3 relevant communities with member counts",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_mvp_timeline",
+          "description": "Each idea includes estimated MVP development timeline",
+          "type": "quantitative"
+        },
+        {
+          "name": "has_pricing_tiers",
+          "description": "Each idea includes at least 2 pricing tiers with specific prices",
+          "type": "quantitative"
+        }
+      ]
+    }
+  ]
+}
