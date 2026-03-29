@@ -1,0 +1,42 @@
+{
+  "name": "@axtra-mind/ai-idea-generator-skill",
+  "version": "1.0.0",
+  "description": "Generate validated AI startup ideas with deep market research, validation data, and go-to-market strategy",
+  "main": "SKILL.md",
+  "scripts": {
+    "postinstall": "node scripts/install-check.js",
+    "test": "python scripts/validate-idea.py --input evals/test-ideas.json"
+  },
+  "keywords": [
+    "ai",
+    "startup",
+    "idea-generation",
+    "market-research",
+    "claude-code",
+    "skill",
+    "mcp",
+    "ideabrowser"
+  ],
+  "author": "axtra-mind",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KJ-AIML/ai-idea-generator-skill"
+  },
+  "bugs": {
+    "url": "https://github.com/KJ-AIML/ai-idea-generator-skill/issues"
+  },
+  "homepage": "https://github.com/KJ-AIML/ai-idea-generator-skill#readme",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "scripts/",
+    "references/",
+    "data/",
+    "requirements.txt"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.8.0"
+  }
+}
